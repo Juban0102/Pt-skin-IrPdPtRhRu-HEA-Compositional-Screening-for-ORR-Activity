@@ -1,0 +1,2916 @@
+<>:108: SyntaxWarning: "is not" with 'str' literal. Did you mean "!="?
+<>:108: SyntaxWarning: "is not" with 'str' literal. Did you mean "!="?
+C:\Users\joeva\AppData\Local\Temp\ipykernel_35868\1158005716.py:108: SyntaxWarning: "is not" with 'str' literal. Did you mean "!="?
+  if slab.site is not 'fcc':
+0
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_000_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_000.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+1
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_000_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_000.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -427610.1737102881
+Slab with adsorbate Energy: -428177.79894268006
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_000_O_adsorption_001.out: 1.650 eV
+1.6497510980369725
+2
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_000_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_000.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+3
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_001_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_001.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+4
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_001_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_001.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -447694.3397652618
+Slab with adsorbate Energy: -448261.93811049353
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_001_O_adsorption_001.out: 1.677 eV
+1.6766382582972028
+5
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_001_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_001.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+6
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_002_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_002.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -427001.7502805396
+Slab with adsorbate Energy: -427569.462692355
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_002_O_adsorption_001.out: 1.563 eV
+1.5625716746689022
+7
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_002_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_002.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+8
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_002_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_002.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+9
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_003_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_003.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+10
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_003_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_003.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -405418.26852875797
+Slab with adsorbate Energy: -405985.75999665365
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_003_O_adsorption_001.out: 1.784 eV
+1.78351559434293
+11
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_003_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_003.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -405418.26852875797
+Slab with adsorbate Energy: -405985.8202640185
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_003_O_adsorption_002.out: 1.723 eV
+1.723248229503838
+12
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_003_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_003.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+13
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_004_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_004.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+14
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_004_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_004.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -403087.7032319794
+Slab with adsorbate Energy: -403655.49323038914
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_004_O_adsorption_001.out: 1.485 eV
+1.4849850802819446
+15
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_004_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_004.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+16
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_005_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_005.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -405996.6295002637
+Slab with adsorbate Energy: -406564.30610938114
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_005_O_adsorption_000.out: 1.598 eV
+1.5983743726063722
+17
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_005_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_005.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -405996.6295002637
+Slab with adsorbate Energy: -406564.0582248308
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_005_O_adsorption_001.out: 1.846 eV
+1.8462589229710602
+18
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_005_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_005.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+19
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_006_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_006.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -396787.5015870484
+Slab with adsorbate Energy: -397355.0022794671
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_006_O_adsorption_001.out: 1.774 eV
+1.7742910713094489
+20
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_006_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_006.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+21
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_006_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_006.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+22
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_007_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_007.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -395268.97109847225
+Slab with adsorbate Energy: -395836.73969580885
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_007_O_adsorption_000.out: 1.506 eV
+1.5063861534252965
+23
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_007_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_007.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -395268.97109847225
+Slab with adsorbate Energy: -395836.4647645035
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_007_O_adsorption_002.out: 1.781 eV
+1.7813174588044376
+24
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_007_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_007.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+25
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_008_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_008.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+26
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_008_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_008.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -428340.8793509957
+Slab with adsorbate Energy: -428908.5269500568
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_008_O_adsorption_001.out: 1.627 eV
+1.6273844289497674
+27
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_008_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_008.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+28
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_009_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_009.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+29
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_010_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_010.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+30
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_010_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_010.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -413094.6616296592
+Slab with adsorbate Energy: -413662.07940354897
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_010_O_adsorption_001.out: 1.857 eV
+1.857209600242527
+31
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_010_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_010.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+32
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_011_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_011.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -431332.71652111644
+Slab with adsorbate Energy: -431900.4465864532
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_011_O_adsorption_000.out: 1.545 eV
+1.544918153285721
+33
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_011_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_011.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -431332.71652111644
+Slab with adsorbate Energy: -431900.5278860408
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_011_O_adsorption_001.out: 1.464 eV
+1.4636185656671614
+34
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_011_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_011.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+35
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_012_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_012.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -384520.753491526
+Slab with adsorbate Energy: -385088.2444365549
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_012_O_adsorption_000.out: 1.784 eV
+1.7840384611298532
+36
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_012_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_012.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -384520.753491526
+Slab with adsorbate Energy: -385088.3064293936
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_012_O_adsorption_001.out: 1.722 eV
+1.7220456224421241
+37
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_012_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_012.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+38
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_013_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_013.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+39
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_013_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_013.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -426540.82888198236
+Slab with adsorbate Energy: -427108.5322862854
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_013_O_adsorption_001.out: 1.572 eV
+1.5715791869696432
+40
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_013_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_013.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+41
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_014_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_014.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -420098.245818089
+Slab with adsorbate Energy: -420666.06083151576
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_014_O_adsorption_001.out: 1.460 eV
+1.4599700632642225
+42
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_014_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_014.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -420098.245818089
+Slab with adsorbate Energy: -420666.0167988707
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_014_O_adsorption_002.out: 1.504 eV
+1.504002708326766
+43
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_014_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_014.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+44
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_015_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_015.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -389046.1236141904
+Slab with adsorbate Energy: -389613.75801436964
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_015_O_adsorption_000.out: 1.641 eV
+1.6405833107672834
+45
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_015_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_015.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -389046.1236141904
+Slab with adsorbate Energy: -389613.618385412
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_015_O_adsorption_001.out: 1.780 eV
+1.7802122684332744
+46
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_015_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_015.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+47
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_016_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_016.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -418804.70004888263
+Slab with adsorbate Energy: -419372.30244480097
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_016_O_adsorption_001.out: 1.673 eV
+1.6725875716909968
+48
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_016_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_016.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+49
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_017_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_017.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401134.4903412019
+Slab with adsorbate Energy: -401702.06728903396
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_017_O_adsorption_001.out: 1.698 eV
+1.6980356579550744
+50
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_017_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_017.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401134.4903412019
+Slab with adsorbate Energy: -401702.13125442585
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_017_O_adsorption_002.out: 1.634 eV
+1.6340702660635316
+51
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_017_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_017.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+52
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_018_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_018.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+53
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_018_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_018.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -404433.094597935
+Slab with adsorbate Energy: -405000.9068325352
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_018_O_adsorption_001.out: 1.463 eV
+1.4627488897784815
+54
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_018_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_018.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -404433.094597935
+Slab with adsorbate Energy: -405000.81261774455
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_018_O_adsorption_002.out: 1.557 eV
+1.556963680453805
+55
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_018_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_018.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+56
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_019_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_019.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -395692.30983652273
+Slab with adsorbate Energy: -396259.7846788071
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_019_O_adsorption_001.out: 1.800 eV
+1.8001412056872823
+57
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_019_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_019.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+58
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_019_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_019.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+59
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_020_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_020.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+60
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_020_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_020.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -402634.0436276773
+Slab with adsorbate Energy: -403201.8218529457
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_020_O_adsorption_001.out: 1.497 eV
+1.496758221615778
+61
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_020_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_020.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+62
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_020_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_020.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+63
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_021_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_021.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -408083.1696320979
+Slab with adsorbate Energy: -408650.7660141643
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_021_O_adsorption_000.out: 1.679 eV
+1.6786014235948414
+64
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_021_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_021.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -408083.1696320979
+Slab with adsorbate Energy: -408650.8129834619
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_021_O_adsorption_001.out: 1.632 eV
+1.6316321260200084
+65
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_021_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_021.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -408083.1696320979
+Slab with adsorbate Energy: -408650.86576701584
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_021_O_adsorption_002.out: 1.579 eV
+1.5788485720657945
+66
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_021_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_021.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+67
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_022_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_022.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -421659.07061788003
+Slab with adsorbate Energy: -422226.67102641496
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_022_O_adsorption_000.out: 1.675 eV
+1.6745749551008657
+68
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_022_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_022.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -421659.07061788003
+Slab with adsorbate Energy: -422226.62406405626
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_022_O_adsorption_001.out: 1.722 eV
+1.721537313798649
+69
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_022_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_022.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+70
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_023_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_023.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -398529.2618706709
+Slab with adsorbate Energy: -399096.8968542623
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_023_O_adsorption_000.out: 1.640 eV
+1.6399998986415767
+71
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_023_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_023.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -398529.2618706709
+Slab with adsorbate Energy: -399097.05324203096
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_023_O_adsorption_001.out: 1.484 eV
+1.483612129955759
+72
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_023_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_023.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -398529.2618706709
+Slab with adsorbate Energy: -399096.7939888366
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_023_O_adsorption_002.out: 1.743 eV
+1.7428653243367762
+73
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_023_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_023.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+74
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_024_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_024.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -414133.7123009111
+Slab with adsorbate Energy: -414701.2071336304
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_024_O_adsorption_000.out: 1.780 eV
+1.7801507707007431
+75
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_024_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_024.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -414133.7123009111
+Slab with adsorbate Energy: -414701.31200263026
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_024_O_adsorption_001.out: 1.675 eV
+1.6752817708437533
+76
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_024_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_024.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+77
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_025.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+78
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_025.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -423831.37170101097
+Slab with adsorbate Energy: -424399.13126335177
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_001.out: 1.515 eV
+1.5154211492298373
+79
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_025.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -423831.37170101097
+Slab with adsorbate Energy: -424398.9963604673
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_002.out: 1.650 eV
+1.6503240337150373
+80
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_025.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -423831.37170101097
+Slab with adsorbate Energy: -424398.97916804283
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_003.out: 1.668 eV
+1.6675164581646413
+81
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_025.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -423831.37170101097
+Slab with adsorbate Energy: -424398.8937747746
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_025_O_adsorption_004.out: 1.753 eV
+1.752909726372195
+82
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_026_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_026.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -416726.2477856513
+Slab with adsorbate Energy: -417293.92319270584
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_026_O_adsorption_000.out: 1.600 eV
+1.5995764354846642
+83
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_026_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_026.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -416726.2477856513
+Slab with adsorbate Energy: -417293.76839897997
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_026_O_adsorption_001.out: 1.754 eV
+1.7543701613575422
+84
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_026_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_026.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+85
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_027_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_027.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+86
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_027_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_027.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401486.860332145
+Slab with adsorbate Energy: -402054.5687483769
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_027_O_adsorption_001.out: 1.567 eV
+1.5665672581197896
+87
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_027_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_027.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+88
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_028_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_028.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -400168.6689676692
+Slab with adsorbate Energy: -400736.3630108481
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_028_O_adsorption_000.out: 1.581 eV
+1.5809403111014717
+89
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_028_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_028.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -400168.6689676692
+Slab with adsorbate Energy: -400736.282585018
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_028_O_adsorption_001.out: 1.661 eV
+1.6613661411937528
+90
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_028_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_028.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+91
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_029_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_029.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -409892.43197129946
+Slab with adsorbate Energy: -410460.16369367344
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_029_O_adsorption_000.out: 1.543 eV
+1.543261116046665
+92
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_029_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_029.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -409892.43197129946
+Slab with adsorbate Energy: -410459.9102152789
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_029_O_adsorption_001.out: 1.797 eV
+1.7967395105769128
+93
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_029_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_029.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -409892.43197129946
+Slab with adsorbate Energy: -410460.13404360536
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_029_O_adsorption_002.out: 1.573 eV
+1.57291118413184
+94
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_029_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_029.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+95
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_030_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_030.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+96
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_030_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_030.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -418885.66414151265
+Slab with adsorbate Energy: -419453.38018836075
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_030_O_adsorption_001.out: 1.559 eV
+1.5589366419261523
+97
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_030_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_030.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -418885.66414151265
+Slab with adsorbate Energy: -419453.4286813598
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_030_O_adsorption_002.out: 1.510 eV
+1.5104436428772487
+98
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_030_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_030.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+99
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_033_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_033.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -428675.1765670527
+Slab with adsorbate Energy: -429242.7747419412
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_033_O_adsorption_000.out: 1.677 eV
+1.6768086015616745
+100
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_033_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_033.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -428675.1765670527
+Slab with adsorbate Energy: -429242.82455305965
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_033_O_adsorption_001.out: 1.627 eV
+1.6269974831046738
+101
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_033_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_033.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -428675.1765670527
+Slab with adsorbate Energy: -429242.7412879938
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_033_O_adsorption_002.out: 1.710 eV
+1.7102625489604861
+102
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_033_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_033.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+103
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_034_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_034.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -397311.2959734891
+Slab with adsorbate Energy: -397878.8218114035
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_034_O_adsorption_000.out: 1.749 eV
+1.7491455756497771
+104
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_034_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_034.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -397311.2959734891
+Slab with adsorbate Energy: -397878.71256150684
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_034_O_adsorption_001.out: 1.858 eV
+1.85839547231069
+105
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_034_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_034.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+106
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_034_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_034.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+107
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_034_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_034.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -397311.2959734891
+Slab with adsorbate Energy: -397878.839042332
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_034_O_adsorption_004.out: 1.732 eV
+1.7319146471235172
+108
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_035_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_035.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -399742.27433325036
+Slab with adsorbate Energy: -400309.93027872307
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_035_O_adsorption_001.out: 1.619 eV
+1.6190380173173935
+109
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_035_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_035.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -399742.27433325036
+Slab with adsorbate Energy: -432794.74971299554
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_035_O_adsorption_004.out: -32483.200 eV
+-32483.200396255157
+110
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_036_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_036.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -432226.99793583166
+Slab with adsorbate Energy: -432794.62982113485
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_036_O_adsorption_001.out: 1.643 eV
+1.6430981868433037
+111
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_036_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_036.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -432226.99793583166
+Slab with adsorbate Energy: -432794.53328140354
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_036_O_adsorption_002.out: 1.740 eV
+1.7396379181553812
+112
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_036_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_036.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+113
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_036_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_036.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -432226.99793583166
+Slab with adsorbate Energy: -432794.5515305821
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_036_O_adsorption_004.out: 1.721 eV
+1.7213887396172822
+114
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_037_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_037.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -432769.65388469934
+Slab with adsorbate Energy: -433337.4245069711
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_037_O_adsorption_001.out: 1.504 eV
+1.5043612182743118
+115
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_037_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_037.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+116
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_037_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_037.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+117
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_037_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_037.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -432769.65388469934
+Slab with adsorbate Energy: -433337.1688055425
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_037_O_adsorption_004.out: 1.760 eV
+1.7600626468446308
+118
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_037_O_adsorption_005.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_037.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -432769.65388469934
+Slab with adsorbate Energy: -433337.04570464336
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_037_O_adsorption_005.out: 1.883 eV
+1.883163546004539
+119
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_038_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_038.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -420079.7257982582
+Slab with adsorbate Energy: -420647.5345620464
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_038_O_adsorption_000.out: 1.466 eV
+1.4662197018295728
+120
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_038_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_038.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -420079.7257982582
+Slab with adsorbate Energy: -420647.36854076746
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_038_O_adsorption_001.out: 1.632 eV
+1.632240980772508
+121
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_039_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_039.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -424554.64906576794
+Slab with adsorbate Energy: -425122.27256737987
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_039_O_adsorption_000.out: 1.651 eV
+1.6514818780959786
+122
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_040_O_adsorption_000..out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_040.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -419616.9557861746
+Slab with adsorbate Energy: -420184.64849830867
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_040_O_adsorption_000..out: 1.582 eV
+1.582271355986336
+123
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_051_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_051.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -442006.75055024086
+Slab with adsorbate Energy: -442574.58443748346
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_051_O_adsorption_000.out: 1.441 eV
+1.4410962474320286
+124
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_051_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_051.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -442006.75055024086
+Slab with adsorbate Energy: -442574.3822299621
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_051_O_adsorption_001.out: 1.643 eV
+1.6433037687928618
+125
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_051_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_051.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -442006.75055024086
+Slab with adsorbate Energy: -442574.5363851728
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_051_O_adsorption_002.out: 1.489 eV
+1.4891485580845938
+126
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_051_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_051.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+127
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_052_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_052.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -379068.1888272482
+Slab with adsorbate Energy: -379635.9597545595
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_052_O_adsorption_000.out: 1.504 eV
+1.5040561786989883
+128
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_052_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_052.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -379068.1888272482
+Slab with adsorbate Energy: -379635.67374998966
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_052_O_adsorption_001.out: 1.790 eV
+1.790060748546125
+129
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_052_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_052.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -379068.1888272482
+Slab with adsorbate Energy: -379635.6566089947
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_052_O_adsorption_002.out: 1.807 eV
+1.8072017435005137
+130
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_052_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_052.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+131
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_053_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_053.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+132
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_053_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_053.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -436097.9329358243
+Slab with adsorbate Energy: -436665.5256314285
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_053_O_adsorption_001.out: 1.682 eV
+1.6822878858328068
+133
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_053_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_053.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+134
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_054_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_054.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+135
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_054_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_054.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -372378.78996024467
+Slab with adsorbate Energy: -372946.4470866915
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_054_O_adsorption_001.out: 1.618 eV
+1.6178570431910657
+136
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_054_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_054.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+137
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_055_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_055.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -376518.85799124994
+Slab with adsorbate Energy: -377086.3454383915
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_055_O_adsorption_000.out: 1.788 eV
+1.7875363484744184
+138
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_055_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_055.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -376518.85799124994
+Slab with adsorbate Energy: -377086.4443655136
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_055_O_adsorption_001.out: 1.689 eV
+1.6886092263411001
+139
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_055_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_055.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+140
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_055_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_055.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+141
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_056_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_056.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -413499.62278464314
+Slab with adsorbate Energy: -414067.04973448376
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_056_O_adsorption_000.out: 1.848 eV
+1.8480336494066023
+142
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_056_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_056.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -413499.62278464314
+Slab with adsorbate Energy: -414067.1714715484
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_056_O_adsorption_001.out: 1.726 eV
+1.7262965847875194
+143
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_056_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_056.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -413499.62278464314
+Slab with adsorbate Energy: -414067.1714715484
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_056_O_adsorption_002.out: 1.726 eV
+1.7262965847875194
+144
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_056_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_056.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+145
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_057_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_057.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -438855.8392442581
+Slab with adsorbate Energy: -439423.4439082453
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_057_O_adsorption_000.out: 1.670 eV
+1.6703195028493383
+146
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_057_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_057.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -438855.8392442581
+Slab with adsorbate Energy: -439423.5079111889
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_057_O_adsorption_001.out: 1.606 eV
+1.6063165592748874
+147
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_057_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_057.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -438855.8392442581
+Slab with adsorbate Energy: -439423.45970295696
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_057_O_adsorption_002.out: 1.655 eV
+1.654524791196195
+148
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_057_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_057.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+149
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_058.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -423368.1196449766
+Slab with adsorbate Energy: -423935.87420749775
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_000.out: 1.520 eV
+1.5204209689071604
+150
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_058.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -423368.1196449766
+Slab with adsorbate Energy: -423935.8448826057
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_001.out: 1.550 eV
+1.5497458609423802
+151
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_058.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -423368.1196449766
+Slab with adsorbate Energy: -423935.83248795645
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_002.out: 1.562 eV
+1.5621405102100425
+152
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_058.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+153
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_058.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -423368.1196449766
+Slab with adsorbate Energy: -423935.640405927
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_058_O_adsorption_004.out: 1.754 eV
+1.754222539628131
+154
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_059_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_059.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401276.83984461235
+Slab with adsorbate Energy: -401844.63429317175
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_059_O_adsorption_000.out: 1.481 eV
+1.4805349306224116
+155
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_059_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_059.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401276.83984461235
+Slab with adsorbate Energy: -401844.47180270596
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_059_O_adsorption_001.out: 1.643 eV
+1.6430253964171015
+156
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_059_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_059.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+157
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_059_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_059.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+158
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_060_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_060.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+159
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_060_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_060.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -394001.02652139677
+Slab with adsorbate Energy: -394568.5549020789
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_060_O_adsorption_001.out: 1.747 eV
+1.7466028079178386
+160
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_060_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_060.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -394001.02652139677
+Slab with adsorbate Energy: -394568.8035077309
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_060_O_adsorption_002.out: 1.498 eV
+1.497997155904045
+161
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_060_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_060.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+162
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_061_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_061.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+163
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_061_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_061.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -422157.2367625777
+Slab with adsorbate Energy: -422724.7897416706
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_061_O_adsorption_001.out: 1.722 eV
+1.7220043971573205
+164
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_061_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_061.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -422157.2367625777
+Slab with adsorbate Energy: -422724.9048814712
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_061_O_adsorption_002.out: 1.607 eV
+1.6068645965677888
+165
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_061_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_061.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+166
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_061_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_061.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -422157.2367625777
+Slab with adsorbate Energy: -422724.81102859194
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_061_O_adsorption_004.out: 1.701 eV
+1.7007174758144856
+167
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_062_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_062.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -413744.15135583526
+Slab with adsorbate Energy: -414311.75604540115
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_062_O_adsorption_001.out: 1.670 eV
+1.6702939241330341
+168
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_062_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_062.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+169
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_063_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_063.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+170
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_063_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_063.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -365193.7379099113
+Slab with adsorbate Energy: -365761.3716836845
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_063_O_adsorption_001.out: 1.641 eV
+1.6412097168175706
+171
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_063_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_063.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -365193.7379099113
+Slab with adsorbate Energy: -365761.33576479385
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_063_O_adsorption_002.out: 1.677 eV
+1.677128607490772
+172
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_063_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_063.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+173
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_063_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_063.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -365193.7379099113
+Slab with adsorbate Energy: -365761.2948897579
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_063_O_adsorption_004.out: 1.718 eV
+1.7180036434691601
+174
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_064_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_064.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+175
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_064_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_064.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -427319.5637965949
+Slab with adsorbate Energy: -427887.15057821304
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_064_O_adsorption_001.out: 1.688 eV
+1.68820187190056
+176
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_064_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_064.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+177
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_065_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_065.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -442550.2163988736
+Slab with adsorbate Energy: -443117.883929593
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_065_O_adsorption_001.out: 1.607 eV
+1.6074527706040271
+178
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_065_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_065.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -442550.2163988736
+Slab with adsorbate Energy: -443118.00236169907
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_065_O_adsorption_002.out: 1.489 eV
+1.4890206645612807
+179
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_065_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_065.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+180
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_066_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_066.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401412.05286640814
+Slab with adsorbate Energy: -401979.71701352805
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_066_O_adsorption_000.out: 1.611 eV
+1.6108363701167718
+181
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_066_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_066.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401412.05286640814
+Slab with adsorbate Energy: -401979.5448409798
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_066_O_adsorption_001.out: 1.783 eV
+1.7830089183661357
+182
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_066_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_066.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+183
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_067_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_067.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+184
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_067_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_067.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -409343.72118135274
+Slab with adsorbate Energy: -409911.1741794266
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_067_O_adsorption_001.out: 1.822 eV
+1.8219854161396825
+185
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_067_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_067.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+186
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_068_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_068.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -399325.3251587497
+Slab with adsorbate Energy: -399892.9673525415
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_068_O_adsorption_000.out: 1.633 eV
+1.6327896982219272
+187
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_068_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_068.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -399325.3251587497
+Slab with adsorbate Energy: -399892.9162351406
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_068_O_adsorption_001.out: 1.684 eV
+1.6839070991517247
+188
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_068_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_068.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+189
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_069_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_069.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -425168.2616288672
+Slab with adsorbate Energy: -425735.8933030101
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_069_O_adsorption_001.out: 1.643 eV
+1.6433093471240454
+190
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_069_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_069.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+191
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_070_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_070.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+192
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_070_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_070.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -428757.0039677751
+Slab with adsorbate Energy: -429324.6737329573
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_070_O_adsorption_001.out: 1.605 eV
+1.6052183078389817
+193
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_070_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_070.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -428757.0039677751
+Slab with adsorbate Energy: -429324.5186532398
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_070_O_adsorption_002.out: 1.760 eV
+1.7602980252958105
+194
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_070_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_070.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+195
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_070_O_adsorption_004.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_070.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -428757.0039677751
+Slab with adsorbate Energy: -429324.72020088515
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_070_O_adsorption_004.out: 1.559 eV
+1.5587503799723663
+196
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_071_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_071.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -410315.73137855995
+Slab with adsorbate Energy: -410883.24891686614
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_071_O_adsorption_000.out: 1.757 eV
+1.7574451838407867
+197
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_071_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_071.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -410315.73137855995
+Slab with adsorbate Energy: -410883.4822074071
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_071_O_adsorption_001.out: 1.524 eV
+1.5241546428550237
+198
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_071_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_071.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+199
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_071_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_071.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+200
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_072_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_072.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -409176.89073345036
+Slab with adsorbate Energy: -409744.4147845292
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_072_O_adsorption_000.out: 1.751 eV
+1.750932411199642
+201
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_072_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_072.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -409176.89073345036
+Slab with adsorbate Energy: -409744.35058171797
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_072_O_adsorption_001.out: 1.815 eV
+1.8151352224193715
+202
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_072_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_072.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -409176.89073345036
+Slab with adsorbate Energy: -409744.5217870376
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_072_O_adsorption_002.out: 1.644 eV
+1.6439299027805419
+203
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_072_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_072.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+204
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_073_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_073.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+205
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_073_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_073.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -419679.98830759886
+Slab with adsorbate Energy: -420247.5721901161
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_073_O_adsorption_001.out: 1.691 eV
+1.6911009727881492
+206
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_073_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_073.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -419679.98830759886
+Slab with adsorbate Energy: -420247.6833907969
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_073_O_adsorption_002.out: 1.580 eV
+1.5799002920065277
+207
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_073_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_073.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+208
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_074_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_074.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+209
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_074_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_074.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -419680.91271926195
+Slab with adsorbate Energy: -420248.61975642084
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_074_O_adsorption_001.out: 1.568 eV
+1.5679463311352038
+210
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_074_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_074.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+211
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_075_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_075.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -428575.9864631183
+Slab with adsorbate Energy: -429143.61748418794
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_075_O_adsorption_001.out: 1.644 eV
+1.6439624203738958
+212
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_075_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_075.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+213
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_075_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_075.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+214
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_076_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_076.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+215
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_076_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_076.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -395293.54598904244
+Slab with adsorbate Energy: -395861.06449076766
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_076_O_adsorption_002.out: 1.756 eV
+1.756481764805244
+216
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_076_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_076.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+217
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_077_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_077.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -393005.9321333646
+Slab with adsorbate Energy: -393573.6982362337
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_077_O_adsorption_000.out: 1.509 eV
+1.508880620964078
+218
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_077_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_077.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -393005.9321333646
+Slab with adsorbate Energy: -393573.697092131
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_077_O_adsorption_001.out: 1.510 eV
+1.510024723622223
+219
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_077_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_077.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+220
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_078_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_078.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -434082.1567150925
+Slab with adsorbate Energy: -434650.0020966957
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_078_O_adsorption_001.out: 1.430 eV
+1.4296018868006968
+221
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_078_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_078.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+222
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_078_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_078.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+223
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_079_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_079.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -442333.7924902577
+Slab with adsorbate Energy: -442901.43345382274
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_079_O_adsorption_000.out: 1.634 eV
+1.6340199249933676
+224
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_079_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_079.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -442333.7924902577
+Slab with adsorbate Energy: -442901.3564077826
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_079_O_adsorption_001.out: 1.711 eV
+1.7110659651478954
+225
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_079_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_079.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+226
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_080_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_080.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+227
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_080_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_080.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+228
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_080_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_080.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+229
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_081_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_081.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -409169.42273336917
+Slab with adsorbate Energy: -409737.2565712231
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_081_O_adsorption_001.out: 1.441 eV
+1.4411456361084447
+230
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_081_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_081.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+231
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_081_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_081.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+232
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_082_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_082.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -435517.74049287563
+Slab with adsorbate Energy: -436085.51015227253
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_082_O_adsorption_000.out: 1.505 eV
+1.5053240931264327
+233
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_082_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_082.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -435517.74049287563
+Slab with adsorbate Energy: -436085.46030414663
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_082_O_adsorption_001.out: 1.555 eV
+1.555172219024712
+234
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_082_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_082.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+235
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_083_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_083.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -399587.2514142043
+Slab with adsorbate Energy: -400154.7954898684
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_083_O_adsorption_001.out: 1.731 eV
+1.730907825953068
+236
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_083_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_083.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+237
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_084_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_084.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -386256.0615416046
+Slab with adsorbate Energy: -386823.73793588806
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_084_O_adsorption_001.out: 1.599 eV
+1.5985892065472171
+238
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_084_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_084.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -386256.0615416046
+Slab with adsorbate Energy: -386823.78519580327
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_084_O_adsorption_002.out: 1.551 eV
+1.5513292913345822
+239
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_084_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_084.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+240
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_085_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_085.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -393151.9367938038
+Slab with adsorbate Energy: -393719.74187793257
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_085_O_adsorption_001.out: 1.470 eV
+1.4698993612799995
+241
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_085_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_085.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -393151.9367938038
+Slab with adsorbate Energy: -393719.5302415307
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_085_O_adsorption_002.out: 1.682 eV
+1.681535763167517
+242
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_085_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_085.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+243
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_086_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_086.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -383351.44688512036
+Slab with adsorbate Energy: -383919.0467211278
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_086_O_adsorption_001.out: 1.675 eV
+1.6751474825686046
+244
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_086_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_086.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -383351.44688512036
+Slab with adsorbate Energy: -383919.01823421026
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_086_O_adsorption_002.out: 1.704 eV
+1.7036344001206771
+245
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_086_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_086.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+246
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_087_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_087.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -411732.33947590296
+Slab with adsorbate Energy: -412299.9468418445
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_087_O_adsorption_001.out: 1.668 eV
+1.6676175485152953
+247
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_087_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_087.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+248
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_087_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_087.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+249
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_088_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_088.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+250
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_088_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_088.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -414936.1035108642
+Slab with adsorbate Energy: -415503.7335079694
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_088_O_adsorption_001.out: 1.645 eV
+1.6449863848064297
+251
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_088_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_088.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -414936.1035108642
+Slab with adsorbate Energy: -415503.5477264638
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_088_O_adsorption_002.out: 1.831 eV
+1.830767890405582
+252
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_088_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_088.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+253
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_089_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_089.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -386599.1559157472
+Slab with adsorbate Energy: -387166.7643134084
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_089_O_adsorption_001.out: 1.667 eV
+1.6665858288432673
+254
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_089_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_089.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+255
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_090_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_090.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+256
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_090_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_090.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -412313.8613964538
+Slab with adsorbate Energy: -412881.3978770125
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_090_O_adsorption_001.out: 1.739 eV
+1.738502931340804
+257
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_090_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_090.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+258
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_091_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_091.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -395484.17905442714
+Slab with adsorbate Energy: -396051.73133704456
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_091_O_adsorption_001.out: 1.723 eV
+1.722700872600285
+259
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_091_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_091.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -395484.17905442714
+Slab with adsorbate Energy: -396051.93032491504
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_091_O_adsorption_002.out: 1.524 eV
+1.523713002123145
+260
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_091_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_091.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+261
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_092_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_092.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+262
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_092_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_092.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -431921.62209856755
+Slab with adsorbate Energy: -432489.188381578
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_092_O_adsorption_001.out: 1.709 eV
+1.7087004795574785
+263
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_092_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_092.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+264
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_093_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_093.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+265
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_093_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_093.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -415804.65369405464
+Slab with adsorbate Energy: -416372.17943101475
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_093_O_adsorption_001.out: 1.749 eV
+1.74924652991092
+266
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_093_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_093.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -415804.65369405464
+Slab with adsorbate Energy: -416372.3244868748
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_093_O_adsorption_002.out: 1.604 eV
+1.60419066986276
+267
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_093_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_093.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+268
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_094_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_094.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401142.94338426314
+Slab with adsorbate Energy: -401710.4431018341
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_094_O_adsorption_001.out: 1.775 eV
+1.775265919069966
+269
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_094_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_094.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -401142.94338426314
+Slab with adsorbate Energy: -401710.52867769066
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_094_O_adsorption_002.out: 1.690 eV
+1.6896900625105218
+270
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_094_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_094.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+271
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_095_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_095.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -364722.8363307357
+Slab with adsorbate Energy: -365290.4467243519
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_095_O_adsorption_001.out: 1.665 eV
+1.66458987383146
+272
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_095_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_095.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+273
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_095_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_095.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+274
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_096_O_adsorption_000.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_096.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+275
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_096_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_096.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -438587.72976536787
+Slab with adsorbate Energy: -439155.51997779513
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_096_O_adsorption_001.out: 1.485 eV
+1.4847710627617516
+276
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_096_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_096.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+277
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_097_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_097.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -452491.13212000864
+Slab with adsorbate Energy: -453058.91591898474
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_097_O_adsorption_001.out: 1.491 eV
+1.4911845139248499
+278
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_097_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_097.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -452491.13212000864
+Slab with adsorbate Energy: -453058.9621460918
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_097_O_adsorption_002.out: 1.445 eV
+1.444957406867502
+279
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_097_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_097.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+280
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_098_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_098.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -444312.3591286238
+Slab with adsorbate Energy: -444879.9835588241
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_098_O_adsorption_001.out: 1.651 eV
+1.6505532897098192
+281
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_098_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_098.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab
+282
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_099_O_adsorption_001.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_099.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -379827.8626574039
+Slab with adsorbate Energy: -380395.30143820995
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_099_O_adsorption_001.out: 1.836 eV
+1.836202684000341
+283
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_099_O_adsorption_002.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_099.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+!!!CALCULATING BINDING ENERGY!!!
+Slab Energy: -379827.8626574039
+Slab with adsorbate Energy: -380395.2627515134
+Adsorption energy for ../../data/raw_data/adsorption_output/O/all\slab_rand_099_O_adsorption_002.out: 1.875 eV
+1.8748893805567377
+284
+--------------------------------------------------------------------------------------
+Slab_with_Adsorbate: ../../data/raw_data/adsorption_output/O/all\slab_rand_099_O_adsorption_003.out
+Slab_only: ../../data/raw_data/slab_only_output\slab_rand_099.out
+Number of Atoms: 46
+[5 5 5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 4 3 3 3 3 3 3 3 3 3 2 2 2 2 2 2 2 2 2 1
+ 1 1 1 1 1 1 1 1 0]
+not fcc slab

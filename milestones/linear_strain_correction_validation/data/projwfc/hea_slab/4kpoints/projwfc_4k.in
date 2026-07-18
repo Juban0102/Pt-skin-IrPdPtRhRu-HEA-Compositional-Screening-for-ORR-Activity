@@ -1,0 +1,5 @@
+&PROJWFC
+ prefix='4kpoints',
+ outdir='../../../tmp/',
+ DeltaE=0.01
+ /
